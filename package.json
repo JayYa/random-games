@@ -21,9 +21,9 @@
     "test:e2e": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/matter-js": "0.20.2",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "oxlint": "1.97.0",
     "subset-font": "2.10.0",
     "typescript": "7.0.2",
